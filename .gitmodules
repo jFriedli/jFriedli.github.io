@@ -10,3 +10,6 @@
 [submodule "labs-src/open-ebus-lab"]
 	path = labs-src/open-ebus-lab
 	url = https://github.com/jFriedli/open-ebus-lab.git
+[submodule "labs-src/forensic-atlas"]
+	path = labs-src/forensic-atlas
+	url = https://github.com/jFriedli/forensic-atlas-site.git
